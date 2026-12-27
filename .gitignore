@@ -1,0 +1,4 @@
+# The videos stay on this computer: they are too big for GitHub, and the page does not need them
+*.MP4
+*.mp4
+.DS_Store
